@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ColorCart - E-commerce Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛍️ ColorCart</h1>
+    <div class="cart-icon">
+        🛒 Cart <span id="cartCount">0</span>
+    </div>
+</header>
+
+<section class="filters">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('electronics')">Electronics</button>
+    <button onclick="filterProducts('fashion')">Fashion</button>
+    <button onclick="filterProducts('shoes')">Shoes</button>
+    <button onclick="filterProducts('groceries')">Groceries</button>
+    <button onclick="filterProducts('home')">Home</button>
+    <button onclick="filterProducts('watches')">Watches</button>
+    <button onclick="filterProducts('beauty')">Beauty</button>
+    <button onclick="filterProducts('sports')">Sports</button>
+    <button onclick="filterProducts('books')">Books</button>
+</section>
+
+<section class="products" id="productContainer"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
